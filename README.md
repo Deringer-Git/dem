@@ -1,0 +1,1 @@
+# DEM Tiles\n\nSRTM1 HGT tiles for Italy (30m resolution).\nSource: NASA SRTM via EarthData.\n
